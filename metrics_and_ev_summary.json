@@ -1,0 +1,12 @@
+{
+  "roc_auc": 0.8359290473207676,
+  "pr_auc": 0.6228170767081351,
+  "brier": 0.1400579913575336,
+  "num_customers": 7032.0,
+  "num_churners": 1869.0,
+  "churn_rate": 0.26578498293515357,
+  "margin_rate": 0.3,
+  "discount_rate": 0.01,
+  "delta": 0.1,
+  "cost": 12.0
+}
